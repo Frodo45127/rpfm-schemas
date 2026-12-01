@@ -263502,6 +263502,11 @@
                 "is_filename": "true",
             },
         },
+        "settlement_type_to_building_chains_junctions_tables": {
+            "settlement_type": {
+                "not_empty": "true",
+            },
+        },
         "settlement_types_tables": {
             "icon": {
                 "is_filename": "true",
